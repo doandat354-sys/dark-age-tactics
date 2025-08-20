@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Age Tactics Guidebook</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Dark Age Tactics</h1>
+        <p class="tagline" data-en="No glory for the weak" data-vi="Không có vinh quang cho kẻ yếu"></p>
+    </header>
+
+    <div class="controls">
+        <div class="language-switcher">
+            <button id="lang-vi" class="lang-button">VI</button>
+            <button id="lang-en" class="lang-button active">EN</button>
+        </div>
+        <div class="color-switcher">
+            <label for="color-select" data-en="Theme Color:" data-vi="Màu nền:"></label>
+            <select id="color-select">
+                <option value="default" data-en="Default" data-vi="Mặc định">Mặc định</option>
+                <option value="darkred" data-en="Dark Red" data-vi="Đỏ đậm">Đỏ đậm</option>
+                <option value="darkblue" data-en="Dark Blue" data-vi="Xanh đậm">Xanh đậm</option>
+                <option value="darkgreen" data-en="Dark Green" data-vi="Xanh lá đậm">Xanh lá đậm</option>
+                <option value="purple" data-en="Purple" data-vi="Tím">Tím</option>
+                <option value="pink" data-en="Pink" data-vi="Hồng">Hồng</option>
+                <option value="cyan" data-en="Cyan" data-vi="Xanh lơ">Xanh lơ</option>
+                <option value="yellow" data-en="Yellow" data-vi="Vàng">Vàng</option>
+                <option value="orange" data-en="Orange" data-vi="Cam">Cam</option>
+                <option value="magenta" data-en="Magenta" data-vi="Hồng cánh sen">Hồng cánh sen</option>
+                <option value="teal" data-en="Teal" data-vi="Xanh ngọc">Xanh ngọc</option>
+                <option value="transparent" data-en="No Color" data-vi="Không Màu">Không Màu</option>
+                <option value="image" data-en="Background Image" data-vi="Hình Nền">Hình Nền</option>
+            </select>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <a href="#teams" class="nav-link" data-en="Team and Legion" data-vi="Team và Legion">Team và Legion</a>
+        <a href="#territory" class="nav-link" data-en="Territory" data-vi="Territory">Territory</a>
+        <a href="#invasion" class="nav-link" data-en="Invasion" data-vi="Invasion">Invasion</a>
+        <a href="#equipment" class="nav-link" data-en="Armor/Weapon/Flag" data-vi="Armor/Weapon/Flag">Armor/Weapon/Flag</a>
+    </nav>
+
+    <main class="content">
+        <section id="teams" class="guide-section">
+            <h2 data-en="1. Team and Legion" data-vi="1. Team và Legion">1. Team và Legion</h2>
+            <p data-en="Your main interaction will be with your team and your legion." data-vi="Tương tác chính của bạn sẽ là với đội quân (Team) và quân đoàn (Legion).">Tương tác chính của bạn sẽ là với đội quân (Team) và quân đoàn (Legion).</p>
+            <p data-en="Team Selection:" data-vi="Chọn Team:"></p>
+            <ul>
+                <li data-en="Use the command <strong>/team</strong> to join a team." data-vi="Sử dụng lệnh <strong>/team</strong> để tham gia một đội.">Sử dụng lệnh <strong>/team</strong> để tham gia một đội.</li>
+            </ul>
+            <p data-en="Legion Management:" data-vi="Quản lý Legion:"></p>
+            <ul>
+                <li data-en="Use the command <strong>/legionsetting</strong> or <strong>/legion</strong> to access the legion management interface." data-vi="Sử dụng lệnh <strong>/legionsetting</strong> hoặc <strong>/legion</strong> để truy cập giao diện quản lý quân đoàn.">Sử dụng lệnh <strong>/legionsetting</strong> hoặc <strong>/legion</strong> để truy cập giao diện quản lý quân đoàn.</li>
+                <li data-en="You can also use a <strong>Legion item</strong> to open this interface." data-vi="Bạn cũng có thể dùng <strong>vật phẩm Legion</strong> để mở giao diện này.">Bạn cũng có thể dùng <strong>vật phẩm Legion</strong> để mở giao diện này.</li>
+            </ul>
+            <p data-en="Steps to create and manage a Legion:" data-vi="Các bước tạo và quản lý một Legion:"></p>
+            <ol>
+                <li data-en="<strong>Setbase:</strong> Requires a minimum empty space of 7x7." data-vi="<strong>Đặt căn cứ (Setbase):</strong> Cần một không gian trống tối thiểu 7x7 ô."><strong>Đặt căn cứ (Setbase):</strong> Cần một không gian trống tối thiểu 7x7 ô.</li>
+                <li data-en="<strong>Buy reserve soldiers:</strong> Purchase soldiers to prepare your legion." data-vi="<strong>Mua lính dự bị:</strong> Mua lính để chuẩn bị cho quân đoàn."><strong>Mua lính dự bị:</strong> Mua lính để chuẩn bị cho quân đoàn.</li>
+                <li data-en="<strong>Equip:</strong> Equip armor and flags for your army." data-vi="<strong>Trang bị:</strong> Trang bị áo giáp và cờ cho quân đội."><strong>Trang bị:</strong> Trang bị áo giáp và cờ cho quân đội.</li>
+                <li data-en="<strong>Summon & Recall:</strong> Use commands to summon or recall soldiers as needed." data-vi="<strong>Triệu hồi & Thu hồi:</strong> Dùng lệnh để triệu hồi hoặc thu hồi quân lính khi cần thiết."><strong>Triệu hồi & Thu hồi:</strong> Dùng lệnh để triệu hồi hoặc thu hồi quân lính khi cần thiết.</li>
+            </ol>
+        </section>
+
+        <section id="territory" class="guide-section">
+            <h2 data-en="2. Territory" data-vi="2. Territory (Lãnh thổ)">2. Territory (Lãnh thổ)</h2>
+            <p data-en="Territory is the center of economic and military activities." data-vi="Lãnh thổ là trung tâm của các hoạt động kinh tế và quân sự.">Lãnh thổ là trung tâm của các hoạt động kinh tế và quân sự.</p>
+            <p data-en="Open the interface:" data-vi="Mở giao diện:"></p>
+            <ul>
+                <li data-en="Use the command <strong>/dom</strong> to open the territory interaction interface." data-vi="Dùng lệnh <strong>/dom</strong> để mở giao diện tương tác với lãnh thổ.">Dùng lệnh <strong>/dom</strong> để mở giao diện tương tác với lãnh thổ.</li>
+            </ul>
+            <p data-en="Acquire territory:" data-vi="Sở hữu lãnh thổ:"></p>
+            <ul>
+                <li data-en="<strong>Buy:</strong> Use the command <strong>/claim</strong> to buy or own a territory with prestige." data-vi="<strong>Mua:</strong> Dùng lệnh <strong>/claim</strong> để mua hoặc sở hữu một lãnh thổ bằng cách sử dụng danh vọng."><strong>Mua:</strong> Dùng lệnh <strong>/claim</strong> để mua hoặc sở hữu một lãnh thổ bằng cách sử dụng danh vọng.</li>
+                <li data-en="<strong>Conquest:</strong> Use the command <strong>/conquest</strong> to conquer a territory. Conditions are that your army must have more than 15 units and the enemy must be eliminated." data-vi="<strong>Chinh phạt:</strong> Dùng lệnh <strong>/conquest</strong> để chiếm lấy một lãnh thổ. Điều kiện là quân đội của bạn phải có trên 15 đơn vị và đối thủ phải bị tiêu diệt."><strong>Chinh phạt:</strong> Dùng lệnh <strong>/conquest</strong> để chiếm lấy một lãnh thổ. Điều kiện là quân đội của bạn phải có trên 15 đơn vị và đối thủ phải bị tiêu diệt.</li>
+            </ul>
+            <p data-en="Manage territory:" data-vi="Quản lý lãnh thổ:"></p>
+            <ul>
+                <li data-en="Use the command <strong>/manage</strong> to manage aspects of the territory:" data-vi="Dùng lệnh <strong>/manage</strong> để quản lý các khía cạnh của lãnh thổ:">Dùng lệnh <strong>/manage</strong> để quản lý các khía cạnh của lãnh thổ:</li>
+                <li data-en="Tax laws" data-vi="Luật thuế">Luật thuế</li>
+                <li data-en="Construction" data-vi="Xây dựng">Xây dựng</li>
+                <li data-en="Military" data-vi="Quân sự">Quân sự</li>
+            </ul>
+        </section>
+
+        <section id="invasion" class="guide-section">
+            <h2 data-en="3. Invasion" data-vi="3. Invasion (Xâm lược)">3. Invasion (Xâm lược)</h2>
+            <p data-en="Create an invasion:" data-vi="Tạo cuộc xâm lược:"></p>
+            <ul>
+                <li data-en="The command <strong>/invasion</strong> is for administrators (admin) only to create major invasions." data-vi="Lệnh <strong>/invasion</strong> chỉ dành cho quản trị viên (admin) để tạo ra các cuộc xâm lược lớn.">Lệnh <strong>/invasion</strong> chỉ dành cho quản trị viên (admin) để tạo ra các cuộc xâm lược lớn.</li>
+            </ul>
+        </section>
+
+        <section id="equipment" class="guide-section">
+            <h2 data-en="4. Armor, Weapon & Flag" data-vi="4. Armor, Weapon & Flag (Trang bị)">4. Armor, Weapon & Flag (Trang bị)</h2>
+            <p data-en="Store equipment:" data-vi="Lưu trữ trang bị:"></p>
+            <ul>
+                <li data-en="<strong>Armor:</strong> Wear the armor and use the command <strong>/armor</strong> to store it." data-vi="<strong>Áo giáp:</strong> Mặc áo giáp lên người và dùng lệnh <strong>/armor</strong> để lưu trữ."><strong>Áo giáp:</strong> Mặc áo giáp lên người và dùng lệnh <strong>/armor</strong> để lưu trữ.</li>
+                <li data-en="<strong>Weapon and Flag:</strong> Hold the weapon or flag in your hand and use the command <strong>/weapon</strong> to store it." data-vi="<strong>Vũ khí và Cờ:</strong> Cầm vũ khí hoặc cờ trên tay và dùng lệnh <strong>/weapon</strong> để lưu trữ."><strong>Vũ khí và Cờ:</strong> Cầm vũ khí hoặc cờ trên tay và dùng lệnh <strong>/weapon</strong> để lưu trữ.</li>
+            </ul>
+            <p class="note" data-en="Note: The above commands are for data storage only. You still need to buy equipment for your army using the command <strong>/dom</strong> or <strong>/order</strong>." data-vi="<strong>Lưu ý:</strong> Các lệnh trên chỉ dùng để lưu trữ dữ liệu. Bạn vẫn cần phải mua trang bị cho quân đội của mình bằng lệnh <strong>/dom</strong> hoặc <strong>/order</strong>."><strong>Lưu ý:</strong> Các lệnh trên chỉ dùng để lưu trữ dữ liệu. Bạn vẫn cần phải mua trang bị cho quân đội của mình bằng lệnh <strong>/dom</strong> hoặc <strong>/order</strong>.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p data-en="Connect with the Dark Age Tactics community:" data-vi="Kết nối với cộng đồng Dark Age Tactics:">Kết nối với cộng đồng Dark Age Tactics:</p>
+        <div class="social-links">
+            <a href="https://discord.gg/WMWDGaaxrT" target="_blank">Discord</a>
+            <a href="https://www.youtube.com/@acvi207" target="_blank">YouTube</a>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

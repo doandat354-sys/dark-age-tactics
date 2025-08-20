@@ -1,0 +1,358 @@
+:root {
+    --bg-color: #0b0b0b;
+    --text-color: #f0f0f0;
+    --primary-color: #e44d26;
+    --secondary-color: #222;
+    --accent-color: #00bcd4;
+    --border-color: #333;
+    --box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s;
+}
+
+body.theme-image {
+    background-image: url('background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    transition: none;
+}
+
+.header {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: linear-gradient(135deg, var(--primary-color), #c63d1d);
+    border-bottom: 2px solid var(--border-color);
+    box-shadow: var(--box-shadow);
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 3rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    letter-spacing: 1px;
+}
+
+.header p {
+    margin: 0.75rem 0 0;
+    font-style: italic;
+    font-size: 1.1rem;
+    color: #ddd;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: var(--secondary-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.language-switcher {
+    text-align: left;
+}
+
+.lang-button {
+    background: none;
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    padding: 0.6rem 1.2rem;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 7px;
+    transition: background-color 0.3s, color 0.3s;
+    margin-right: 0.5rem;
+}
+
+.lang-button:hover,
+.lang-button.active {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+    border-color: var(--accent-color);
+}
+
+.color-switcher label {
+    margin-right: 0.75rem;
+    font-weight: bold;
+}
+
+.color-switcher select {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    padding: 0.6rem 1rem;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    background: var(--secondary-color);
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: var(--box-shadow);
+}
+
+.nav-link {
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.75rem 1.5rem;
+    border-radius: 7px;
+    transition: background-color 0.3s, color 0.3s;
+    margin: 0 0.5rem;
+}
+
+.nav-link:hover {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+}
+
+.content {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+.guide-section {
+    background: var(--secondary-color);
+    padding: 2.5rem;
+    margin-bottom: 2rem;
+    border-radius: 10px;
+    box-shadow: var(--box-shadow);
+    border: 1px solid var(--border-color);
+    transition: background-color 0.3s;
+}
+
+ul, ol {
+    margin: 1.2rem 0;
+    padding-left: 2rem;
+}
+
+li {
+    margin-bottom: 0.75rem;
+    line-height: 1.8;
+}
+
+strong {
+    color: var(--accent-color);
+}
+
+.note {
+    background-color: #333;
+    padding: 1.5rem;
+    border-left: 5px solid var(--accent-color);
+    margin-top: 2rem;
+    border-radius: 7px;
+}
+
+.footer {
+    text-align: center;
+    padding: 2.5rem 1rem;
+    background: var(--secondary-color);
+    border-top: 1px solid var(--border-color);
+    box-shadow: var(--box-shadow);
+}
+
+.social-links a {
+    color: var(--text-color);
+    margin: 0 1.5rem;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+    font-size: 1.1rem;
+}
+
+.social-links a:hover {
+    color: var(--accent-color);
+}
+
+/* ---------------------------------------------------------------------------------- */
+/* Responsive Design (Mobile First) - Đã được tối ưu hóa */
+/* ---------------------------------------------------------------------------------- */
+
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+
+    .header {
+        padding: 2rem 1rem;
+    }
+    
+    .header h1 {
+        font-size: 2.2rem;
+    }
+
+    .header p {
+        font-size: 1rem;
+    }
+
+    .controls {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.75rem;
+        padding: 1rem;
+    }
+
+    .language-switcher {
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+        width: 100%;
+    }
+
+    .lang-button {
+        flex: 1;
+        margin: 0;
+    }
+
+    .color-switcher {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .color-switcher label {
+        margin-bottom: 0.5rem;
+    }
+
+    .color-switcher select {
+        width: 100%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 0.5rem 0;
+    }
+
+    .nav-link {
+        margin: 0.25rem 0;
+        padding: 0.75rem 1rem;
+        text-align: center;
+        width: auto;
+    }
+
+    .content {
+        padding: 0 1.5rem;
+    }
+
+    .guide-section {
+        padding: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .guide-section h2 {
+        font-size: 1.75rem;
+        margin-bottom: 1rem;
+    }
+
+    ul, ol {
+        padding-left: 1.5rem;
+    }
+
+    .social-links a {
+        margin: 0 1rem;
+        font-size: 1rem;
+    }
+}
+
+/* Custom Themes - Main colors */
+.theme-default {
+    --bg-color: #0b0b0b;
+    --secondary-color: #222;
+    --primary-color: #e44d26;
+    --accent-color: #00bcd4;
+}
+.theme-darkred {
+    --bg-color: #330000;
+    --secondary-color: #4d0000;
+    --primary-color: #ff4500;
+    --accent-color: #ff8c00;
+}
+.theme-darkblue {
+    --bg-color: #000033;
+    --secondary-color: #00004d;
+    --primary-color: #4169e1;
+    --accent-color: #6495ed;
+}
+.theme-darkgreen {
+    --bg-color: #003300;
+    --secondary-color: #004d00;
+    --primary-color: #3cb371;
+    --accent-color: #90ee90;
+}
+
+/* New Colors */
+.theme-purple {
+    --bg-color: #36013f;
+    --secondary-color: #550266;
+    --primary-color: #a020f0;
+    --accent-color: #c790f4;
+}
+.theme-pink {
+    --bg-color: #3c0617;
+    --secondary-color: #6b0c2a;
+    --primary-color: #ff1493;
+    --accent-color: #ff87c2;
+}
+.theme-cyan {
+    --bg-color: #013f3d;
+    --secondary-color: #026663;
+    --primary-color: #00ffff;
+    --accent-color: #7fffd4;
+}
+.theme-yellow {
+    --bg-color: #3d3b01;
+    --secondary-color: #636102;
+    --primary-color: #ffd700;
+    --accent-color: #fffb8a;
+}
+.theme-orange {
+    --bg-color: #3d1c01;
+    --secondary-color: #632d02;
+    --primary-color: #ffa500;
+    --accent-color: #ffc25c;
+}
+.theme-magenta {
+    --bg-color: #3f0132;
+    --secondary-color: #660251;
+    --primary-color: #ff00ff;
+    --accent-color: #ff99ff;
+}
+.theme-teal {
+    --bg-color: #003333;
+    --secondary-color: #004d4d;
+    --primary-color: #008080;
+    --accent-color: #48d1cc;
+}
+
+/* Specific theme for transparent/no color */
+.theme-transparent .guide-section,
+.theme-transparent .navbar,
+.theme-transparent .footer,
+.theme-transparent .controls {
+    background-color: transparent;
+}
+
+/* Specific theme for background image */
+body.theme-image .guide-section,
+body.theme-image .navbar,
+body.theme-image .footer,
+body.theme-image .controls {
+    background-color: rgba(34, 34, 34, 0.8);
+}
